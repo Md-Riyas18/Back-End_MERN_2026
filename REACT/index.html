@@ -1,11 +1,200 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>REACT TASKS</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
-    
+
+<body class="bg-[#3E4651] min-h-screen">
+
+    <!-- Back Button -->
+    <a href="../index.html"
+        class="fixed top-6 right-6 z-50 bg-[#21C1F3] hover:bg-[#159FCB] text-[#282C34] font-semibold px-6 py-3 rounded-full shadow-lg transition-all duration-300 hover:scale-105">
+        ← Back
+    </a>
+
+    <!-- Header -->
+    <header
+        class="w-full bg-[#343A40] py-6 md:py-9 flex justify-center items-center border-b border-[#21C1F3] shadow-sm">
+
+        <h1 class="text-3xl md:text-5xl font-extrabold tracking-wider text-[#21C1F3] font-sans">
+            REACT TASKS
+        </h1>
+
+    </header>
+
+    <!-- Main Section -->
+    <main class="max-w-6xl mx-auto px-6 py-11">
+
+        <!-- Grid: 3 Columns on Desktop, Automatic Rows -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 justify-items-center items-start">
+
+
+            <!-- Day 4 -->
+            <div
+                class="bg-[#21C1F3] w-64 h-fit p-7 rounded-3xl border border-[#21C1F3] shadow-md hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+
+                <h2 class="text-2xl font-bold tracking-wide text-[#282C34] mb-5">
+                    Day-01
+                </h2>
+
+                <div class="space-y-2">
+
+                    <a href="https://github.com/Md-Riyas18/Back-End_MERN_2026/tree/40bf7e8bc2de86fc7bdf5171abcd95f03ac1b1fd/REACT/Day-01/task1"
+                        class="block text-center bg-[#282C34] hover:bg-[#1D2128] text-[#21C1F3] font-semibold tracking-wide py-3 px-5 rounded-full transition-all duration-300 hover:scale-105 hover:-translate-y-1 hover:shadow-lg">
+                        Task-1
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Day 5 -->
+            <!-- <div
+                class="bg-[#21C1F3] w-64 h-fit p-7 rounded-3xl border border-[#21C1F3] shadow-md hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+
+                <h2 class="text-2xl font-bold tracking-wide text-[#282C34] mb-5">
+                    Day-5
+                </h2>
+
+                <div class="space-y-2">
+
+                    <a href="https://github.com/Md-Riyas18/Front_End_2026_batch/tree/e534b607512846c524cd37f202e27fff41cf0a9c/REACT/Day-5/my-app"
+                        class="block text-center bg-[#282C34] hover:bg-[#1D2128] text-[#21C1F3] font-semibold tracking-wide py-3 px-5 rounded-full transition-all duration-300 hover:scale-105 hover:-translate-y-1 hover:shadow-lg">
+                        Task-1
+                    </a>
+
+                </div>
+
+            </div> -->
+
+            <!-- Day 6 -->
+            <!-- <div
+                class="bg-[#21C1F3] w-64 h-fit p-7 rounded-3xl border border-[#21C1F3] shadow-md hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+
+                <h2 class="text-2xl font-bold tracking-wide text-[#282C34] mb-5">
+                    Day-6
+                </h2>
+
+                <div class="space-y-2">
+
+                    <a href="https://github.com/Md-Riyas18/Front_End_2026_batch/tree/24197465f8c66f5fab2daeee815ac39024fbbbc9/REACT/Day-6"
+                        class="block text-center bg-[#282C34] hover:bg-[#1D2128] text-[#21C1F3] font-semibold tracking-wide py-3 px-5 rounded-full transition-all duration-300 hover:scale-105 hover:-translate-y-1 hover:shadow-lg">
+                        Task-1
+                    </a>
+
+                </div>
+
+            </div> -->
+
+            <!-- Add Day 7, Day 8, etc. below this line -->
+
+
+            <!-- <div
+                class="bg-[#21C1F3] w-64 h-fit p-7 rounded-3xl border border-[#21C1F3] shadow-md hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+
+                <h2 class="text-2xl font-bold tracking-wide text-[#282C34] mb-5">
+                    Day-7
+                </h2>
+
+                <div class="space-y-2">
+
+                    <a href="https://github.com/Md-Riyas18/Front_End_2026_batch/tree/e2e8cf5212c722b4744405e05bd7a5c1894f8491/REACT/Day-7/useState/src"
+                        class="block text-center bg-[#282C34] hover:bg-[#1D2128] text-[#21C1F3] font-semibold tracking-wide py-3 px-5 rounded-full transition-all duration-300 hover:scale-105 hover:-translate-y-1 hover:shadow-lg">
+                        Task-1
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="bg-[#21C1F3] w-64 h-fit p-7 rounded-3xl border border-[#21C1F3] shadow-md hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+
+                <h2 class="text-2xl font-bold tracking-wide text-[#282C34] mb-5">
+                    Day-8
+                </h2>
+
+                <div class="space-y-2">
+
+                    <a href="https://github.com/Md-Riyas18/Front_End_2026_batch/tree/e2e8cf5212c722b4744405e05bd7a5c1894f8491/REACT/Day-8/filehandling/src"
+                        class="block text-center bg-[#282C34] hover:bg-[#1D2128] text-[#21C1F3] font-semibold tracking-wide py-3 px-5 rounded-full transition-all duration-300 hover:scale-105 hover:-translate-y-1 hover:shadow-lg">
+                        Task-1
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div
+                class="bg-[#21C1F3] w-64 h-fit p-7 rounded-3xl border border-[#21C1F3] shadow-md hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+
+                <h2 class="text-2xl font-bold tracking-wide text-[#282C34] mb-5">
+                    Day-9
+                </h2>
+
+                <div class="space-y-2">
+
+                    <a href="https://github.com/Md-Riyas18/Front_End_2026_batch/tree/4fb890087e2cb9f3408a5926cd03239ac9c25b8d/REACT/Day-9/localstorage/src"
+                        class="block text-center bg-[#282C34] hover:bg-[#1D2128] text-[#21C1F3] font-semibold tracking-wide py-3 px-5 rounded-full transition-all duration-300 hover:scale-105 hover:-translate-y-1 hover:shadow-lg">
+                        Task-1
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="bg-[#21C1F3] w-64 h-fit p-7 rounded-3xl border border-[#21C1F3] shadow-md hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+
+                <h2 class="text-2xl font-bold tracking-wide text-[#282C34] mb-5">
+                    Day-10
+                </h2>
+
+                <div class="space-y-2">
+
+                    <a href="https://github.com/Md-Riyas18/Front_End_2026_batch/tree/4fb890087e2cb9f3408a5926cd03239ac9c25b8d/REACT/Day-10/auth/src"
+                        class="block text-center bg-[#282C34] hover:bg-[#1D2128] text-[#21C1F3] font-semibold tracking-wide py-3 px-5 rounded-full transition-all duration-300 hover:scale-105 hover:-translate-y-1 hover:shadow-lg">
+                        Task-1
+                    </a>
+
+                </div>
+
+            </div>
+
+             <div
+                class="bg-[#21C1F3] w-64 h-fit p-7 rounded-3xl border border-[#21C1F3] shadow-md hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+
+                <h2 class="text-2xl font-bold tracking-wide text-[#282C34] mb-5">
+                    Diwail Project
+                </h2>
+
+                <div class="space-y-2">
+
+                    <a href="https://github.com/Md-Riyas18/Front_End_2026_batch/tree/0e83dbe14cbcc222edc41d4a4cc292d9547cc404/REACT/Diwail.project/diwail-project/src"
+                        class="block text-center bg-[#282C34] hover:bg-[#1D2128] text-[#21C1F3] font-semibold tracking-wide py-3 px-5 rounded-full transition-all duration-300 hover:scale-105 hover:-translate-y-1 hover:shadow-lg">
+                        Task-1
+                    </a>
+
+                </div>
+
+            </div> -->
+
+
+        </div>
+
+    </main>
+
 </body>
+
 </html>
+
+
