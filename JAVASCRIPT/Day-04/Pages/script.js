@@ -31,3 +31,49 @@ const welcomeMessage = (name) => {
 };
 
 greetUser("Mukund", welcomeMessage);
+
+
+
+// task - 3
+
+// const family = (sudhakar,wife, nathiya) => {
+//         nathiya(sudhakar,wife)
+// }
+
+// const developer = (name,name2) => {
+    
+//     console.log(`Sudhakar is a ${name}`);
+//     console.log(`Sudhakar wife is a ${name2}`);
+    
+    
+// }
+
+// family("Chef","Nathiyaaa",developer)
+
+
+
+// task - 3
+
+const num = (t) => {
+    
+    return new Promise((resolve,reject) => {
+        
+        if (t%2==0) {
+          resolve(`Even No:${t}`)  
+        }
+        else {
+            reject(`Odd No:${t}`)
+        }
+
+    })
+}
+
+num(10)
+
+    .then((even) => {
+    console.log(even);
+    
+    }).catch((odd)=> {
+    console.log(odd);
+    
+})
