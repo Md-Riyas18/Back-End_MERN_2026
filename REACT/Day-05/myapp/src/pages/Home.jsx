@@ -7,7 +7,7 @@ const Home = () => {
   return (
       <>
           
-            <div className="flex justify-between items-center mt-8 px-6">
+            <div className="flex justify-between items-center mt-8 px-6">=
 
     <button
         onClick={() => nav("/contact")}
