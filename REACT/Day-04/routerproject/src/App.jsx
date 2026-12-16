@@ -1,5 +1,5 @@
 
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, Outlet } from "react-router-dom";
 
 import Navbar from "./assets/component/Navbar";
 
@@ -7,16 +7,20 @@ import Home from "./assets/pages/Home";
 import Student from "./assets/pages/Student";
 import About from "./assets/pages/About";
 import Content from "./assets/pages/Content";
+import Login from "./assets/pages/Login";
+import Mainrouter from "./assets/outlet/Mainrouter";
 
 const App = () => {
   return (
     <div>
 
-      <Navbar />
+      
 
       <div className="p-5">
 
         <Routes>
+
+          <Route element={<Mainrouter/>}>
 
           <Route path="/" element={<Home />} />
 
@@ -26,6 +30,11 @@ const App = () => {
 
           <Route path="/contact" element={<Content />} />
 
+          
+
+        </Route>
+
+        <Route path="/login" element={<Login />} />
         </Routes>
 
       </div>
