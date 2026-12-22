@@ -59,7 +59,7 @@ const Objfile = () => {
     
     const HandleDelete = (index) => {
         
-        setArr((p) => [...p].filter((i) => i !== index))
+        setArr((p) => [...p].filter((e,i) => i !== index))
         setObjDatas({
             username: "",
             userage: "",
@@ -109,7 +109,7 @@ const Objfile = () => {
                         <h2>{e.useremail}</h2>
 
                         <button onClick={() => HandleEdit(e, i)}>Edit</button>
-                        <button onClick={()=>HandleDelete}>Delete</button>
+                        <button onClick={()=>HandleDelete(i)}>Delete</button>
                     </div>
                 ))}
             </div>
