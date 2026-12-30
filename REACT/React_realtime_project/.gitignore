@@ -1,0 +1,17 @@
+# Dependencies (never commit — Vercel installs fresh Linux binaries)
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+**/dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log

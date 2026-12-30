@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   @keyframes snowfall-left {
     0% {
@@ -22,6 +24,227 @@
     }
     100% {
       transform: translate3d(-12px, 112vh, 0) rotate(360deg);
+    }
+  }
+
+  @keyframes rain-fall {
+    0% {
+      transform: translate3d(12px, -15vh, 0) rotate(12deg);
+      opacity: 0;
+    }
+    10% {
+      opacity: 1;
+    }
+    90% {
+      opacity: 0.9;
+    }
+    100% {
+      transform: translate3d(-48px, 115vh, 0) rotate(12deg);
+      opacity: 0;
+    }
+  }
+
+  @keyframes lightning-flash {
+    0%, 84%, 88%, 92%, 100% {
+      opacity: 0;
+    }
+    85.5% {
+      opacity: 0.55;
+    }
+    87% {
+      opacity: 0.1;
+    }
+    89.5% {
+      opacity: 0.42;
+    }
+  }
+
+  @keyframes lightning-bolt {
+    0%, 84%, 89%, 93%, 100% {
+      opacity: 0;
+      transform: scaleY(0.95);
+    }
+    85.2% {
+      opacity: 1;
+      transform: scaleY(1);
+    }
+    87% {
+      opacity: 0.15;
+    }
+    89.2% {
+      opacity: 0.9;
+      transform: scaleY(1.02);
+    }
+  }
+
+  @keyframes sun-spin {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes sun-pulse {
+    0%, 100% {
+      transform: scale(1);
+      opacity: 0.9;
+    }
+    50% {
+      transform: scale(1.12);
+      opacity: 1;
+    }
+  }
+
+  @keyframes sun-mote {
+    0%, 100% {
+      transform: translate3d(0, 0, 0) scale(0.9);
+      opacity: 0.35;
+    }
+    50% {
+      transform: translate3d(16px, -24px, 0) scale(1.25);
+      opacity: 0.9;
+    }
+  }
+
+  @keyframes bird-bob {
+    0%, 100% {
+      transform: translateY(0) rotate(0deg);
+    }
+    35% {
+      transform: translateY(-2px) rotate(-4deg);
+    }
+    70% {
+      transform: translateY(0) rotate(3deg);
+    }
+  }
+
+  @keyframes branch-sway {
+    0%, 100% {
+      transform: rotate(-2deg);
+    }
+    50% {
+      transform: rotate(3deg);
+    }
+  }
+
+  @keyframes wind-sweep-lr {
+    0% {
+      transform: translate3d(-40vw, 0, 0);
+      opacity: 0;
+    }
+    15% {
+      opacity: 0.8;
+    }
+    80% {
+      opacity: 0.7;
+    }
+    100% {
+      transform: translate3d(115vw, -18px, 0);
+      opacity: 0;
+    }
+  }
+
+  @keyframes wind-sweep-rl {
+    0% {
+      transform: translate3d(115vw, 0, 0) scaleX(-1);
+      opacity: 0;
+    }
+    18% {
+      opacity: 0.65;
+    }
+    80% {
+      opacity: 0.55;
+    }
+    100% {
+      transform: translate3d(-40vw, 14px, 0) scaleX(-1);
+      opacity: 0;
+    }
+  }
+
+  @keyframes leaf-glide-lr {
+    0% {
+      transform: translate3d(-12vw, 0, 0) rotate(0deg);
+      opacity: 0;
+    }
+    10% {
+      opacity: 0.95;
+    }
+    28% {
+      transform: translate3d(22vw, -28px, 0) rotate(120deg);
+    }
+    52% {
+      transform: translate3d(52vw, 24px, 0) rotate(260deg);
+    }
+    76% {
+      transform: translate3d(82vw, -20px, 0) rotate(410deg);
+    }
+    92% {
+      opacity: 0.85;
+    }
+    100% {
+      transform: translate3d(112vw, 12px, 0) rotate(540deg);
+      opacity: 0;
+    }
+  }
+
+  @keyframes leaf-glide-rl {
+    0% {
+      transform: translate3d(112vw, 0, 0) rotate(0deg);
+      opacity: 0;
+    }
+    12% {
+      opacity: 0.9;
+    }
+    34% {
+      transform: translate3d(76vw, 26px, 0) rotate(-130deg);
+    }
+    60% {
+      transform: translate3d(42vw, -22px, 0) rotate(-290deg);
+    }
+    85% {
+      transform: translate3d(12vw, 18px, 0) rotate(-420deg);
+      opacity: 0.8;
+    }
+    100% {
+      transform: translate3d(-12vw, -10px, 0) rotate(-520deg);
+      opacity: 0;
+    }
+  }
+
+  @keyframes card-wind-streak {
+    0% {
+      transform: translateX(-110%);
+      opacity: 0;
+    }
+    20% {
+      opacity: 0.85;
+    }
+    75% {
+      opacity: 0.65;
+    }
+    100% {
+      transform: translateX(130%);
+      opacity: 0;
+    }
+  }
+
+  @keyframes card-breeze-sway {
+    0%, 100% {
+      transform: rotate(-0.45deg) translateX(0);
+    }
+    50% {
+      transform: rotate(0.45deg) translateX(3px);
+    }
+  }
+
+  @keyframes gold-shine {
+    0% {
+      transform: translateX(-140%) skewX(-20deg);
+    }
+    100% {
+      transform: translateX(260%) skewX(-20deg);
     }
   }
 }
